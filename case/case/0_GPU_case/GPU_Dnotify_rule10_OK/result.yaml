@@ -1,0 +1,5 @@
+- rule name: gpu_rule_15
+  Root cause: Whisper mode
+  Component: Driver
+  Solution: check why non-quiet AC mode, Whisper mode is on
+  修复及验证: ''

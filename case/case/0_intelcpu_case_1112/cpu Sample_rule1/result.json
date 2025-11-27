@@ -1,0 +1,10 @@
+{
+  "diagnosis_time": "2025-11-27 11:06:33",
+  "case_type": [
+    "Intel_Case"
+  ],
+  "config_file": "D:\\PycharmProjects\\02_Pefromance\\graph_config\\intel_graph.json",
+  "total_rules_checked": 10,
+  "triggered_rules": 0,
+  "results": []
+}

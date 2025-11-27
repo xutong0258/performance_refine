@@ -1,0 +1,405 @@
+{
+  "graph": {
+    "metadata": {
+      "name": "Intel Performance Issue Detection Graph",
+      "version": "2.0.0",
+      "description": "Intel CPU 性能问题检测知识图谱",
+      "author": "Performance Team",
+      "created_date": "2024-01-01"
+    },
+    "nodes": {
+      "logs": {
+        "intel_fail_log": {
+          "type": "LOG",
+          "source": "",
+          "file_type": "TAT",
+          "description": "Intel TAT 日志文件"
+        }
+      },
+      "conditions": {
+        "cond_freq_power_corr_low": {
+          "type": "CONDITION",
+          "class": "CorrelationCondition",
+          "description": "CPU频率与功率相关系数过低",
+          "params": {
+            "col_1": "CPU(0-X)-Frequency(MHz)",
+            "col_2": "Power-Package Power(Watts)",
+            "method": "pearson",
+            "threshold": 0.56,
+            "operator": "<"
+          }
+        },
+        "cond_freq_less_400": {
+          "type": "CONDITION",
+          "class": "ThresholdCondition",
+          "description": "CPU频率低于400MHz",
+          "params": {
+            "col": "CPU(0-X)-Frequency(MHz)",
+            "threshold": 400,
+            "operator": "<"
+          }
+        },
+        "cond_contains_prochot": {
+          "type": "CONDITION",
+          "class": "ContainsCondition",
+          "description": "IA Clip Reason包含prochot",
+          "params": {
+            "col": "Turbo Parameters-IA Clip Reason",
+            "value": "prochot",
+            "case_sensitive": false
+          }
+        },
+        "cond_temp_over_limit": {
+          "type": "CONDITION",
+          "class": "TemperatureCondition",
+          "description": "温度超过限制(TJMAX - TCC Offset)",
+          "params": {
+            "temp_col": "Miscellaneous-MSR Package Temperature(Degree C)",
+            "tjmax_col": "Miscellaneous-TJMAX Temperature(Degree C)",
+            "tcc_offset_col": "Miscellaneous-TCC Offset Temperature(Degree C)",
+            "operator": ">"
+          }
+        },
+        "cond_package_power_diff": {
+          "type": "CONDITION",
+          "class": "CompareAverageCondition",
+          "description": "Package Power fail/pass差异大于3%",
+          "params": {
+            "col": "Power-Package Power(Watts)",
+            "threshold_percent": 3,
+            "operator": ">"
+          }
+        },
+        "cond_rest_power_diff": {
+          "type": "CONDITION",
+          "class": "CompareAverageCondition",
+          "description": "Rest of Package Power fail/pass差异大于3%",
+          "params": {
+            "col": "Power-Rest of Package Power(Watts)",
+            "threshold_percent": 3,
+            "operator": ">"
+          }
+        },
+        "cond_idle_power_diff": {
+          "type": "CONDITION",
+          "class": "IdleAverageCondition",
+          "description": "Idle阶段Package Power差异大于3%",
+          "params": {
+            "col": "Power-Package Power(Watts)",
+            "threshold_percent": 3,
+            "operator": ">"
+          }
+        },
+        "cond_contains_vr_thermal": {
+          "type": "CONDITION",
+          "class": "ContainsCondition",
+          "description": "IA Clip Reason包含VR thermal alert",
+          "params": {
+            "col": "Turbo Parameters-IA Clip Reason",
+            "value": "VR thermal alert",
+            "case_sensitive": false
+          }
+        },
+        "cond_contains_vr_tdc": {
+          "type": "CONDITION",
+          "class": "ContainsCondition",
+          "description": "IA Clip Reason包含VR_TDC",
+          "params": {
+            "col": "Turbo Parameters-IA Clip Reason",
+            "value": "VR_TDC",
+            "case_sensitive": false
+          }
+        },
+        "cond_contains_pl1": {
+          "type": "CONDITION",
+          "class": "ContainsCondition",
+          "description": "IA Clip Reason包含PL1",
+          "params": {
+            "col": "Turbo Parameters-IA Clip Reason",
+            "value": "PL1",
+            "case_sensitive": false
+          }
+        },
+        "cond_contains_thermal_event": {
+          "type": "CONDITION",
+          "class": "ContainsCondition",
+          "description": "IA Clip Reason包含Thermal Event",
+          "params": {
+            "col": "Turbo Parameters-IA Clip Reason",
+            "value": "Thermal Event",
+            "case_sensitive": false
+          }
+        },
+        "cond_tcc_offset_diff": {
+          "type": "CONDITION",
+          "class": "CompareAverageCondition",
+          "description": "TCC Offset fail/pass差异大于3%",
+          "params": {
+            "col": "Miscellaneous-TCC Offset Temperature(Degree C)",
+            "threshold_percent": 3,
+            "operator": ">"
+          }
+        },
+        "cond_contains_tvb": {
+          "type": "CONDITION",
+          "class": "ContainsCondition",
+          "description": "IA Clip Reason包含TVB",
+          "params": {
+            "col": "Turbo Parameters-IA Clip Reason",
+            "value": "TVB",
+            "case_sensitive": false
+          }
+        }
+      },
+      "rules": {
+        "rule_1": {
+          "type": "RULE",
+          "name": "Frequency和package power行为不一致",
+          "condition_logic": "cond_freq_power_corr_low",
+          "root_cause_id": "rc_freq_power_mismatch",
+          "judgment_standard": "Frequency和package power行为不一致",
+          "comparison_rule": "fail的CPU(0-X)-Frequency(MHz)与Power-Package Power(Watts)的列值取相关系数，相关系数对数值的影响比较小，越接近1行为越一致"
+        },
+        "rule_2": {
+          "type": "RULE",
+          "name": "Power prochot检测",
+          "condition_logic": "cond_freq_less_400 AND cond_contains_prochot",
+          "root_cause_id": "rc_power_prochot",
+          "judgment_standard": "CPU0-Frequency(MHz)=399且Turbo Parameters-lA clip Reason存在prochot",
+          "comparison_rule": "CPU0-Frequency(MHz)<400，查看同列的Turbo Parameters-lA clip Reason若存在prochot"
+        },
+        "rule_3": {
+          "type": "RULE",
+          "name": "Thermal prochot检测",
+          "condition_logic": "cond_freq_less_400 AND cond_contains_prochot AND cond_temp_over_limit",
+          "root_cause_id": "rc_thermal_prochot",
+          "judgment_standard": "CPU0-Frequency(MHz)=399且Turbo Parameters-lA clip Reason存在prochot且温度超限",
+          "comparison_rule": "查询CPU(0-X)-Frequency(MHz)<400的列，查看同列的Turbo Parameters-IA Clip Reason若存在prochot，MSR Package Temperature > TJMAX - TCC Offset"
+        },
+        "rule_6": {
+          "type": "RULE",
+          "name": "Rest power较高",
+          "condition_logic": "cond_package_power_diff OR cond_rest_power_diff",
+          "root_cause_id": "rc_rest_power_high",
+          "judgment_standard": "Power-Package Power(Watts)指标和Pass文件比较差别较大",
+          "comparison_rule": "Power-Package Power(Watts)取平均值与pass的文件取同列取平均值对比（3%），无明显差别的话Power-Rest of Package Power(Watts)指标取平均值和Pass文件的同列取平均值比对（3%）"
+        },
+        "rule_7": {
+          "type": "RULE",
+          "name": "Idle power较高",
+          "condition_logic": "cond_idle_power_diff",
+          "root_cause_id": "rc_idle_power_high",
+          "judgment_standard": "idle power有明显差别，ewma曲线表现差别大",
+          "comparison_rule": "Power-Package Power(Watts)idle阶段数据取平均值与pass的文件取同列idle阶段取平均值对比（3%）"
+        },
+        "rule_9": {
+          "type": "RULE",
+          "name": "VR thermal alert检测",
+          "condition_logic": "cond_contains_vr_thermal",
+          "root_cause_id": "rc_vr_thermal_alert",
+          "judgment_standard": "Turbo Parameters-IA Clip Reason=VR thermal alert",
+          "comparison_rule": "取Turbo Parameters-IA Clip Reason列中有VR thermal alert"
+        },
+        "rule_10": {
+          "type": "RULE",
+          "name": "VR TDC Clip检测",
+          "condition_logic": "cond_contains_vr_tdc",
+          "root_cause_id": "rc_vr_tdc_clip",
+          "judgment_standard": "Turbo Parameters-IA Clip Reason=VR TDC Clip-Power",
+          "comparison_rule": "取Turbo Parameters-IA Clip Reason列中有VR_TDC"
+        },
+        "rule_11": {
+          "type": "RULE",
+          "name": "Tau异常检测",
+          "condition_logic": "cond_contains_pl1 AND cond_package_power_diff",
+          "root_cause_id": "rc_tau_abnormal",
+          "judgment_standard": "结合package power/PL1/P2/，发现clip reason是PL1但是package power明显跟PL1有滞后的情况下，对比Tau",
+          "comparison_rule": "当clip reason是PL1但是package power与PL1偏差大"
+        },
+        "rule_12": {
+          "type": "RULE",
+          "name": "TCC offset异常检测",
+          "condition_logic": "cond_contains_thermal_event AND cond_tcc_offset_diff",
+          "root_cause_id": "rc_tcc_offset_abnormal",
+          "judgment_standard": "Turbo Parameters-IA Clip Reason=Thermal Event",
+          "comparison_rule": "偏差在3%以上的，当Turbo Parameters-IA Clip Reason=Thermal Event时，Miscellaneous-TCc Offset Temperature(Degree C) pass和fail对比"
+        },
+        "rule_18": {
+          "type": "RULE",
+          "name": "TVB检测",
+          "condition_logic": "cond_contains_tvb",
+          "root_cause_id": "rc_vr_tdc_tvb",
+          "judgment_standard": "IA clip reason包含TVB",
+          "comparison_rule": "Turbo Parameters-IA Clip Reason列中有TVB"
+        }
+      },
+      "root_causes": {
+        "rc_freq_power_mismatch": {
+          "type": "ROOT_CAUSE",
+          "name": "Frequency和Package Power不一致",
+          "component": "",
+          "solution_id": "sol_check_further",
+          "description": "CPU频率和功率包的行为表现不一致"
+        },
+        "rc_power_prochot": {
+          "type": "ROOT_CAUSE",
+          "name": "Power prochot",
+          "component": "Power",
+          "solution_id": "sol_check_prochot",
+          "description": "电源热保护触发"
+        },
+        "rc_thermal_prochot": {
+          "type": "ROOT_CAUSE",
+          "name": "Thermal prochot",
+          "component": "Thermal",
+          "solution_id": "sol_check_thermal_prochot",
+          "description": "温度热保护触发"
+        },
+        "rc_rest_power_high": {
+          "type": "ROOT_CAUSE",
+          "name": "Rest power higher",
+          "component": "Power",
+          "solution_id": "sol_check_rest_power",
+          "description": "休息功耗偏高"
+        },
+        "rc_idle_power_high": {
+          "type": "ROOT_CAUSE",
+          "name": "Idle power higher",
+          "component": "EE",
+          "solution_id": "sol_check_idle_power",
+          "description": "空闲功耗偏高"
+        },
+        "rc_vr_thermal_alert": {
+          "type": "ROOT_CAUSE",
+          "name": "VR thermal alert-thermal",
+          "component": "Thermal",
+          "solution_id": "sol_check_vr_temp",
+          "description": "电压调节器温度警告"
+        },
+        "rc_vr_tdc_clip": {
+          "type": "ROOT_CAUSE",
+          "name": "VR TDC Clip-Power",
+          "component": "Power",
+          "solution_id": "sol_check_vr_tdc",
+          "description": "电压调节器TDC限制"
+        },
+        "rc_tau_abnormal": {
+          "type": "ROOT_CAUSE",
+          "name": "Tau abnormal",
+          "component": "Thermal",
+          "solution_id": "sol_check_tau",
+          "description": "Tau参数异常"
+        },
+        "rc_tcc_offset_abnormal": {
+          "type": "ROOT_CAUSE",
+          "name": "TCC offset abnormal",
+          "component": "Thermal",
+          "solution_id": "sol_change_tcc_offset",
+          "description": "TCC offset参数异常"
+        },
+        "rc_vr_tdc_tvb": {
+          "type": "ROOT_CAUSE",
+          "name": "VR_TDC",
+          "component": "power",
+          "solution_id": "sol_retest_0c",
+          "description": "VR TDC相关的TVB问题"
+        }
+      },
+      "solutions": {
+        "sol_check_further": {
+          "type": "SOLUTION",
+          "description": "",
+          "verification": ""
+        },
+        "sol_check_prochot": {
+          "type": "SOLUTION",
+          "description": "Please power check prochot reason further",
+          "verification": ""
+        },
+        "sol_check_thermal_prochot": {
+          "type": "SOLUTION",
+          "description": "Please power Thermal prochot reason further.",
+          "verification": ""
+        },
+        "sol_check_rest_power": {
+          "type": "SOLUTION",
+          "description": "check any other function behvior calls CPU power during benchmark",
+          "verification": ""
+        },
+        "sol_check_idle_power": {
+          "type": "SOLUTION",
+          "description": "PHM logs check idle power high reason",
+          "verification": ""
+        },
+        "sol_check_vr_temp": {
+          "type": "SOLUTION",
+          "description": "Please check if VR temperature over spec during benchmark",
+          "verification": ""
+        },
+        "sol_check_vr_tdc": {
+          "type": "SOLUTION",
+          "description": "Please power check if VR TDC meet sepc",
+          "verification": ""
+        },
+        "sol_check_tau": {
+          "type": "SOLUTION",
+          "description": "",
+          "verification": ""
+        },
+        "sol_change_tcc_offset": {
+          "type": "SOLUTION",
+          "description": "",
+          "verification": "change Tcc offset value to pass, verify"
+        },
+        "sol_retest_0c": {
+          "type": "SOLUTION",
+          "description": "please reteset with temperature 0C envrioment",
+          "verification": "0度环境下复测"
+        }
+      }
+    },
+    "relationships": [
+      {
+        "from": "intel_fail_log",
+        "to": "cond_freq_power_corr_low",
+        "relation": "PROVIDES_DATA"
+      },
+      {
+        "from": "cond_freq_power_corr_low",
+        "to": "rule_1",
+        "relation": "EVALUATES_FOR"
+      },
+      {
+        "from": "rule_1",
+        "to": "rc_freq_power_mismatch",
+        "relation": "TRIGGERS"
+      },
+      {
+        "from": "rc_freq_power_mismatch",
+        "to": "sol_check_further",
+        "relation": "RESOLVES_BY"
+      },
+      {
+        "from": "cond_freq_less_400",
+        "to": "rule_2",
+        "relation": "EVALUATES_FOR"
+      },
+      {
+        "from": "cond_contains_prochot",
+        "to": "rule_2",
+        "relation": "EVALUATES_FOR"
+      },
+      {
+        "from": "rule_2",
+        "to": "rc_power_prochot",
+        "relation": "TRIGGERS"
+      },
+      {
+        "from": "rc_power_prochot",
+        "to": "sol_check_prochot",
+        "relation": "RESOLVES_BY"
+      }
+    ]
+  }
+}
+

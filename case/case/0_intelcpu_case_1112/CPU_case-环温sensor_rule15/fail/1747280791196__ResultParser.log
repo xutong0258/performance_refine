@@ -1,0 +1,781 @@
+Thu, 15 May 2025 11:47:50: INFO     ==========>ResultParser<=============
+Thu, 15 May 2025 11:47:50: INFO     command line: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\ResultParser.exe report -single_report -source C:\ProgramData\PXA\Logs\PXA054\0100_CinebenchR23 -prefix 1747280791196
+Thu, 15 May 2025 11:47:50: INFO     No need to parse reserved data
+Thu, 15 May 2025 11:47:50: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Config.yaml
+Thu, 15 May 2025 11:47:50: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job.yaml
+Thu, 15 May 2025 11:47:50: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job_thermal.yaml
+Thu, 15 May 2025 11:47:50: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job_BXA.yaml
+Thu, 15 May 2025 11:47:50: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job_Perf.yaml
+Thu, 15 May 2025 11:47:50: INFO     =========== Create Summary/Analysis Report =========== 
+Thu, 15 May 2025 11:47:51: ERROR    'NoneType' object is not iterable
+Thu, 15 May 2025 11:47:51: ERROR    Traceback (most recent call last):
+  File "common\CommonLib.py", line 230, in warp
+  File "report\report_summary.py", line 487, in _fetch_time_line
+TypeError: 'NoneType' object is not iterable
+
+Thu, 15 May 2025 11:47:51: WARNING  ===> suppress exception, return None <===
+Thu, 15 May 2025 11:47:51: INFO     Skip file, .cb23 - 1747280791196_cb23_multiplecore.cb23
+Thu, 15 May 2025 11:47:51: INFO     Skip file, .cb23 - 1747280791196_cb23_multiplecore.cb23
+Thu, 15 May 2025 11:47:51: INFO     Skip file, .json - 1747280791196_cgttinfo.json
+Thu, 15 May 2025 11:47:51: INFO     Skip file, .json - 1747280791196_cgttinfo.json
+Thu, 15 May 2025 11:47:51: INFO     Skip file, .json - 1747280791196_cgttinfo_unitinfo.json
+Thu, 15 May 2025 11:47:51: INFO     Skip file, .json - 1747280791196_cgttinfo_unitinfo.json
+Thu, 15 May 2025 11:47:51: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\ToolMap.yaml
+Thu, 15 May 2025 11:47:51: INFO     Try to parse csv file, tat -- 1747280791196_iptat_15-05-2025_11h-46-41s275.csv
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Power-Package Power(Watts) --> Package Power, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Power-Package Power(Watts) --> cpu_pwr, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_1 Power(Watts) --> PL1 Power, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_2 Power(Watts) --> PL2 Power, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Gfx Component-Current Slice-Gfx Frequency(MHz) --> iGpu Frequency, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Gfx Component-P0 Frequency(MHz) --> iGpu P0 Frequency, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Gfx Component-PN Frequency(MHz) --> iGpu PN Frequency, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU{{CoreNum}}-Frequency(MHz) --> Core{{CoreNum}} Frequency, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU-Info-LFM(MHz) --> LFM, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU-Info-HFM(MHz) --> HFM, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Pkg CState Residency-C8(percent) --> PC8, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Pkg CState Residency-C10(percent) --> PC10, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Miscellaneous-MMIO Package Temperature(Degree C) --> Package Temp, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Power-MSR EWMA Package Power(Watts) not exist!
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Gfx Component-DTS(Degree C) --> iGPU DTS, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Power-Integrated Graphics Power(Watts) not exist!
+Thu, 15 May 2025 11:47:51: INFO     ConfigTDP-NominalTDPFrequency(MHz) not exist!
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU-Info-{{PCoreNum}}- Core Active(MHz) --> Core{{PCoreNum}} Active Frequency, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU-Info-{{CoreNum}}- pCore Active(MHz) --> Cpu{{CoreNum}} pCore Active Freq, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU-Info-{{CoreNum}}- eCore Active(MHz) --> Cpu{{CoreNum}} eCore Active Freq, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Battery 1-Current rate of drain(mW/h) not exist!
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: Battery0-Current Rate(mW/h) --> Battery Current rate, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Core1 Active Frequency not exist!
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU-Info-1- pCore Active(MHz) --> Core1 Active Freq, match flag: 0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU0-Core Type --> pCore 0 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU1-Core Type --> pCore 1 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU2-Core Type --> pCore 2 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU3-Core Type --> pCore 3 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU4-Core Type --> pCore 4 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU5-Core Type --> pCore 5 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU6-Core Type --> pCore 6 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU7-Core Type --> pCore 7 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU8-Core Type --> pCore 8 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU9-Core Type --> pCore 9 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU10-Core Type --> pCore 10 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU11-Core Type --> pCore 11 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU12-Core Type --> pCore 12 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU13-Core Type --> pCore 13 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU14-Core Type --> pCore 14 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU15-Core Type --> pCore 15 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU16-Core Type --> eCore 16 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU17-Core Type --> eCore 17 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU18-Core Type --> eCore 18 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU19-Core Type --> eCore 19 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU20-Core Type --> eCore 20 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU21-Core Type --> eCore 21 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU22-Core Type --> eCore 22 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU23-Core Type --> eCore 23 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU24-Core Type --> eCore 24 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU25-Core Type --> eCore 25 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU26-Core Type --> eCore 26 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU27-Core Type --> eCore 27 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU28-Core Type --> eCore 28 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU29-Core Type --> eCore 29 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU30-Core Type --> eCore 30 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU31-Core Type --> eCore 31 Freq
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU0-Core Type --> pCore 0 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU1-Core Type --> pCore 1 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU2-Core Type --> pCore 2 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU3-Core Type --> pCore 3 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU4-Core Type --> pCore 4 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU5-Core Type --> pCore 5 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU6-Core Type --> pCore 6 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU7-Core Type --> pCore 7 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU8-Core Type --> pCore 8 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU9-Core Type --> pCore 9 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU10-Core Type --> pCore 10 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU11-Core Type --> pCore 11 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU12-Core Type --> pCore 12 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU13-Core Type --> pCore 13 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU14-Core Type --> pCore 14 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU15-Core Type --> pCore 15 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU0-Core Type --> pCore 0 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU1-Core Type --> pCore 1 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU2-Core Type --> pCore 2 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU3-Core Type --> pCore 3 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU4-Core Type --> pCore 4 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU5-Core Type --> pCore 5 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU6-Core Type --> pCore 6 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU7-Core Type --> pCore 7 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU8-Core Type --> pCore 8 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU9-Core Type --> pCore 9 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU10-Core Type --> pCore 10 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU11-Core Type --> pCore 11 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU12-Core Type --> pCore 12 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU13-Core Type --> pCore 13 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU14-Core Type --> pCore 14 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU15-Core Type --> pCore 15 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU0-Core Type --> pCore 0 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU1-Core Type --> pCore 1 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU2-Core Type --> pCore 2 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU3-Core Type --> pCore 3 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU4-Core Type --> pCore 4 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU5-Core Type --> pCore 5 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU6-Core Type --> pCore 6 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU7-Core Type --> pCore 7 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU8-Core Type --> pCore 8 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU9-Core Type --> pCore 9 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU10-Core Type --> pCore 10 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU11-Core Type --> pCore 11 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU12-Core Type --> pCore 12 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU13-Core Type --> pCore 13 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU14-Core Type --> pCore 14 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU15-Core Type --> pCore 15 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU16-Core Type --> eCore 16 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU17-Core Type --> eCore 17 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU18-Core Type --> eCore 18 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU19-Core Type --> eCore 19 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU20-Core Type --> eCore 20 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU21-Core Type --> eCore 21 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU22-Core Type --> eCore 22 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU23-Core Type --> eCore 23 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU24-Core Type --> eCore 24 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU25-Core Type --> eCore 25 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU26-Core Type --> eCore 26 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU27-Core Type --> eCore 27 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU28-Core Type --> eCore 28 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU29-Core Type --> eCore 29 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU30-Core Type --> eCore 30 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU31-Core Type --> eCore 31 C0
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU16-Core Type --> eCore 16 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU17-Core Type --> eCore 17 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU18-Core Type --> eCore 18 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU19-Core Type --> eCore 19 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU20-Core Type --> eCore 20 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU21-Core Type --> eCore 21 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU22-Core Type --> eCore 22 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU23-Core Type --> eCore 23 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU24-Core Type --> eCore 24 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU25-Core Type --> eCore 25 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU26-Core Type --> eCore 26 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU27-Core Type --> eCore 27 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU28-Core Type --> eCore 28 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU29-Core Type --> eCore 29 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU30-Core Type --> eCore 30 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU31-Core Type --> eCore 31 C6
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU16-Core Type --> eCore 16 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU17-Core Type --> eCore 17 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU18-Core Type --> eCore 18 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU19-Core Type --> eCore 19 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU20-Core Type --> eCore 20 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU21-Core Type --> eCore 21 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU22-Core Type --> eCore 22 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU23-Core Type --> eCore 23 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU24-Core Type --> eCore 24 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU25-Core Type --> eCore 25 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU26-Core Type --> eCore 26 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU27-Core Type --> eCore 27 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU28-Core Type --> eCore 28 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU29-Core Type --> eCore 29 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU30-Core Type --> eCore 30 C7
+Thu, 15 May 2025 11:47:51: INFO     Column mapped: CPU31-Core Type --> eCore 31 C7
+Thu, 15 May 2025 11:47:52: INFO     Try to parse csv file, tat -- 1747280791196_iptat_15-05-2025_11h-46-41s275.csv
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Power-Package Power(Watts) --> Package Power, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Power-Package Power(Watts) --> cpu_pwr, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_1 Power(Watts) --> PL1 Power, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_2 Power(Watts) --> PL2 Power, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Gfx Component-Current Slice-Gfx Frequency(MHz) --> iGpu Frequency, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Gfx Component-P0 Frequency(MHz) --> iGpu P0 Frequency, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Gfx Component-PN Frequency(MHz) --> iGpu PN Frequency, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU{{CoreNum}}-Frequency(MHz) --> Core{{CoreNum}} Frequency, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU-Info-LFM(MHz) --> LFM, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU-Info-HFM(MHz) --> HFM, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Pkg CState Residency-C8(percent) --> PC8, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Pkg CState Residency-C10(percent) --> PC10, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Miscellaneous-MMIO Package Temperature(Degree C) --> Package Temp, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Power-MSR EWMA Package Power(Watts) not exist!
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Gfx Component-DTS(Degree C) --> iGPU DTS, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Power-Integrated Graphics Power(Watts) not exist!
+Thu, 15 May 2025 11:47:52: INFO     ConfigTDP-NominalTDPFrequency(MHz) not exist!
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU-Info-{{PCoreNum}}- Core Active(MHz) --> Core{{PCoreNum}} Active Frequency, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU-Info-{{CoreNum}}- pCore Active(MHz) --> Cpu{{CoreNum}} pCore Active Freq, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU-Info-{{CoreNum}}- eCore Active(MHz) --> Cpu{{CoreNum}} eCore Active Freq, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Battery 1-Current rate of drain(mW/h) not exist!
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: Battery0-Current Rate(mW/h) --> Battery Current rate, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Core1 Active Frequency not exist!
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU-Info-1- pCore Active(MHz) --> Core1 Active Freq, match flag: 0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU0-Core Type --> pCore 0 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU1-Core Type --> pCore 1 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU2-Core Type --> pCore 2 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU3-Core Type --> pCore 3 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU4-Core Type --> pCore 4 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU5-Core Type --> pCore 5 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU6-Core Type --> pCore 6 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU7-Core Type --> pCore 7 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU8-Core Type --> pCore 8 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU9-Core Type --> pCore 9 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU10-Core Type --> pCore 10 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU11-Core Type --> pCore 11 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU12-Core Type --> pCore 12 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU13-Core Type --> pCore 13 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU14-Core Type --> pCore 14 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU15-Core Type --> pCore 15 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU16-Core Type --> eCore 16 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU17-Core Type --> eCore 17 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU18-Core Type --> eCore 18 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU19-Core Type --> eCore 19 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU20-Core Type --> eCore 20 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU21-Core Type --> eCore 21 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU22-Core Type --> eCore 22 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU23-Core Type --> eCore 23 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU24-Core Type --> eCore 24 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU25-Core Type --> eCore 25 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU26-Core Type --> eCore 26 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU27-Core Type --> eCore 27 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU28-Core Type --> eCore 28 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU29-Core Type --> eCore 29 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU30-Core Type --> eCore 30 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU31-Core Type --> eCore 31 Freq
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU0-Core Type --> pCore 0 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU1-Core Type --> pCore 1 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU2-Core Type --> pCore 2 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU3-Core Type --> pCore 3 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU4-Core Type --> pCore 4 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU5-Core Type --> pCore 5 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU6-Core Type --> pCore 6 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU7-Core Type --> pCore 7 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU8-Core Type --> pCore 8 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU9-Core Type --> pCore 9 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU10-Core Type --> pCore 10 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU11-Core Type --> pCore 11 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU12-Core Type --> pCore 12 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU13-Core Type --> pCore 13 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU14-Core Type --> pCore 14 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU15-Core Type --> pCore 15 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU0-Core Type --> pCore 0 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU1-Core Type --> pCore 1 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU2-Core Type --> pCore 2 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU3-Core Type --> pCore 3 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU4-Core Type --> pCore 4 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU5-Core Type --> pCore 5 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU6-Core Type --> pCore 6 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU7-Core Type --> pCore 7 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU8-Core Type --> pCore 8 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU9-Core Type --> pCore 9 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU10-Core Type --> pCore 10 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU11-Core Type --> pCore 11 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU12-Core Type --> pCore 12 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU13-Core Type --> pCore 13 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU14-Core Type --> pCore 14 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU15-Core Type --> pCore 15 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU0-Core Type --> pCore 0 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU1-Core Type --> pCore 1 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU2-Core Type --> pCore 2 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU3-Core Type --> pCore 3 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU4-Core Type --> pCore 4 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU5-Core Type --> pCore 5 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU6-Core Type --> pCore 6 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU7-Core Type --> pCore 7 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU8-Core Type --> pCore 8 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU9-Core Type --> pCore 9 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU10-Core Type --> pCore 10 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU11-Core Type --> pCore 11 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU12-Core Type --> pCore 12 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU13-Core Type --> pCore 13 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU14-Core Type --> pCore 14 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU15-Core Type --> pCore 15 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU16-Core Type --> eCore 16 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU17-Core Type --> eCore 17 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU18-Core Type --> eCore 18 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU19-Core Type --> eCore 19 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU20-Core Type --> eCore 20 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU21-Core Type --> eCore 21 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU22-Core Type --> eCore 22 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU23-Core Type --> eCore 23 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU24-Core Type --> eCore 24 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU25-Core Type --> eCore 25 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU26-Core Type --> eCore 26 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU27-Core Type --> eCore 27 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU28-Core Type --> eCore 28 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU29-Core Type --> eCore 29 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU30-Core Type --> eCore 30 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU31-Core Type --> eCore 31 C0
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU16-Core Type --> eCore 16 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU17-Core Type --> eCore 17 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU18-Core Type --> eCore 18 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU19-Core Type --> eCore 19 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU20-Core Type --> eCore 20 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU21-Core Type --> eCore 21 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU22-Core Type --> eCore 22 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU23-Core Type --> eCore 23 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU24-Core Type --> eCore 24 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU25-Core Type --> eCore 25 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU26-Core Type --> eCore 26 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU27-Core Type --> eCore 27 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU28-Core Type --> eCore 28 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU29-Core Type --> eCore 29 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU30-Core Type --> eCore 30 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU31-Core Type --> eCore 31 C6
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU16-Core Type --> eCore 16 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU17-Core Type --> eCore 17 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU18-Core Type --> eCore 18 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU19-Core Type --> eCore 19 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU20-Core Type --> eCore 20 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU21-Core Type --> eCore 21 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU22-Core Type --> eCore 22 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU23-Core Type --> eCore 23 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU24-Core Type --> eCore 24 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU25-Core Type --> eCore 25 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU26-Core Type --> eCore 26 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU27-Core Type --> eCore 27 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU28-Core Type --> eCore 28 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU29-Core Type --> eCore 29 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU30-Core Type --> eCore 30 C7
+Thu, 15 May 2025 11:47:52: INFO     Column mapped: CPU31-Core Type --> eCore 31 C7
+Thu, 15 May 2025 11:47:53: INFO     Try to parse csv file, ectool -- 1747280791196_performancelog.csv
+Thu, 15 May 2025 11:47:53: INFO     CPU Local Temp(4B0) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: CPU Local Temp --> CPU local Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     GPU Local Temp(4B4) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: GPU Local Temp --> GPU local Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     PCH Local Temp(4B6) not exist!
+Thu, 15 May 2025 11:47:53: INFO     CPU Remote Temp(4B1) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: CPU Sensor Temp --> CPU sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     GPU Remote Temp(4B3) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: GPU Sensor Temp --> GPU sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     PCH Remote Temp(4B2) not exist!
+Thu, 15 May 2025 11:47:53: INFO     SSD Temp(4B5) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: SSD Sensor Temp --> SSD sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     Charge IC Temp(4B7) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: ChargeIC Sensor Temp --> charge sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     AmbientSensor not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: Environment Sensor Temp --> Environment Sensor, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     Not exist col: AdapterH
+Thu, 15 May 2025 11:47:53: INFO     Not exist col: PsysH
+Thu, 15 May 2025 11:47:53: INFO     Try to parse csv file, ectool -- 1747280791196_performancelog.csv
+Thu, 15 May 2025 11:47:53: INFO     CPU Local Temp(4B0) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: CPU Local Temp --> CPU local Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     GPU Local Temp(4B4) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: GPU Local Temp --> GPU local Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     PCH Local Temp(4B6) not exist!
+Thu, 15 May 2025 11:47:53: INFO     CPU Remote Temp(4B1) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: CPU Sensor Temp --> CPU sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     GPU Remote Temp(4B3) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: GPU Sensor Temp --> GPU sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     PCH Remote Temp(4B2) not exist!
+Thu, 15 May 2025 11:47:53: INFO     SSD Temp(4B5) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: SSD Sensor Temp --> SSD sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     Charge IC Temp(4B7) not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: ChargeIC Sensor Temp --> charge sensor Temp, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     AmbientSensor not exist!
+Thu, 15 May 2025 11:47:53: INFO     Column mapped: Environment Sensor Temp --> Environment Sensor, match flag: 0
+Thu, 15 May 2025 11:47:53: INFO     Not exist col: AdapterH
+Thu, 15 May 2025 11:47:53: INFO     Not exist col: PsysH
+Thu, 15 May 2025 11:47:53: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\AutoMark.yaml
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PROCHOT not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: MISC VRHOT not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Power-IA Core Power(Watts) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EWMA not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Turbo Parameters-MMIO Power Limit_4 Power(Watts) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STAPM not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STAPM Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SLOW PPT Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SLOW PPT not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FAST PPT Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FAST PPT not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: MISC STAPM Time Constant not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: MISC Slow PPT Time Constant not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SOCKET Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SVI3 Telemetry Power VDDCR_VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SVI3 Telemetry Power VDDCR_SOC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Power Correlation VDDCR_SOC Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SOC SOC Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Base Frequency not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Max Frequency not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Core{{PCoreNum}} Active Frequency not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ConfigTDP-NominalTDPFrequency(MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STT APU Limit (C) [0] (C) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STT APU Value (C) [0] (C) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STT Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STT Value not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STT HS2 Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STT HS2 Value not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE2 Value THM CORE not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Value THM not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE2 Limit THM CORE not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Limit THM not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE2 Value THM SOC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE2 Limit THM SOC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CORE THM Value CCX0 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CORE THM Value CCX1 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CORE THM Limit CCX0 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CORE THM Limit CCX1 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DPTC PCB_SENSOR_APU not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DPTC PCB_SENSOR_REMOTE not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DPTC PCB_SENSOR_GPU not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Limit TDC VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Value TDC VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC TDC Limit VDDCR_VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC TDC Value VDDCR_VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC VDD Limit (A) [0] (A) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC SOC Limit (A) [0] (A) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Limit TDC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Value TDC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC VDD Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC SOC Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TDC SOC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Limit EDC VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE Value EDC VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC EDC Limit VDDCR_VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC IddMax Max VDDCR_VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC IddMax Avg VDDCR_VDD not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC VDD Limit (A) [0] (A) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC SOC Limit (A) [0] (A) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC EDC Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC EDC Value not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EDC VDD Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: P3T Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Power-IA Core Power(Watts) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EWMA not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Turbo Parameters-MMIO Power Limit_4 Power(Watts) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Power-Integrated Graphics Power(Watts) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GFX GFX Freq not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GFX GFX Freq Eff not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Freq Eff GFX (GHz) [0] (GHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE2 Limit THM GFX not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: INFRASTRUCTURE2 Value THM GFX not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:thml_cap not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:pwr_cap not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:volt_cap not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:pstate_cap not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Capping Reason not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TPP_Measured not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TPP_Measured2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Target_TPP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Target_TPP_Limit2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:AC_TPP_Target not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:pwr_fbvdd not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:FBVDD Power (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:pwr_nvvdd not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:NVVDD Power (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC Max Rated TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC VBIOS Rated TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:cpu_tdp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU TDP (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:MSVDD Power (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Default_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Max_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Min_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Target_TPP_Offset not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC VBIOS Rated TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_VBIOS_Rated_TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC Max Rated TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Target_TPP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Target_TPP_Limit2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:AC_Baseline_TGP_mode_2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:AC_Max_GPU_Offset not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:AC_Min_GPU_Offset not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:AC_TPP_Target not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Default_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Max_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Min_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Target_TPP_Offset not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Configurable_TGP_Offset not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_VBIOS_Max_TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Max_GPU_Offset not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_Min_GPU_Offset not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TPP_Measured not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: TPP_Measured2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DB-DC_TPP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DC_CPU_TDP_Limit(mW) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DC CPU TDP Limit (mW) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:FBVDD Power (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:pwr_fbvdd not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:NVVDD Power (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:pwr_nvvdd not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC Max GPU Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC VBIOS Rated TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:MSVDD Power (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Default_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Max_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Min_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_CPU_TDP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU TDP (W) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC VBIOS Rated TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC Max GPU Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DB-DC_TPP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DB-DC_SysPower_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DB-DC_ROS_reserve not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DC_CPU_TDP_Limit(mW) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DC_GPU_TDP_Limit(mW) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DB-DC_GPU_TDP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DB-DC_GPU_TDP_Limit2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Target_TPP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_SysPower_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_ROS_Reserve_Override not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_VBIOS_Rated_TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_VBIOS_Max_TGP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Default_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Max_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Min_GPU_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_CPU_TDP_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:DB-DC_Batt_Current_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:Batt_Voltage not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Battery_Current_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DC_Battery_Current_Limit not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Current not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Voltage not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:gpc_clk not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:GPC Clock (MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:clk_mem not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:Memory Clock (MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Base Clock not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Boost Clock not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Memory Clock not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:t_gpu not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:Temperature GPU (C) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Target Temp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Maximum Operating Temperature not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Slowdown Temperature not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Shutdown Temperature not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:mem_temp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:Temperature Memory (C) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Memory Aggressive Slow Temperature not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:fb_util not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:gpc_util not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:GPU Utilization (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:FB Utilization (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PState not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Slowdown not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: D Notifier not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PPAB State not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Gpu State not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: RTD3 Enabled not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GC6 Enabled not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GCOFF Enabled not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: RTD3 Support Type not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Not Enter GC6 Reason not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Not Enter GCOFF Reason not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Turbo On not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Turbo Off not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Throt On not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Throt Off not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Temp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Sensor not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU_Avg not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Turbo On not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Turbo Off not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Throt On not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Throt Off not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Temp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Sensor not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU_Avg not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: STP Sensor not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Thm Turbo On not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Thm Turbo Off not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Thm Throt On not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Thm Throt Off not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PCH local Temp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PCH sensor Temp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PCH not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: VRAMSensor not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FBVDDQSensor not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Fan1 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Fan2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Core Utility (avg) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Total CPU Utility not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Core Usage (avg) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Total CPU Usage not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Max CPU/Thread Usage not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Package Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IA Cores Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GT Cores Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PL1 Power Limit (Static) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PL1 Power Limit (Dynamic) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PL2 Power Limit (Static) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PL2 Power Limit (Dynamic) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Rail Powers (avg) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU Core (NVVDD) Input Power (sum) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPU 16-pin HVPWR Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Package Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IA Cores Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GT Cores Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: System Agent Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Rest-of-Chip Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Core Effective Clocks (avg) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Average Effective Clock not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Core Distance to TjMAX (avg) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Core Temperatures (avg) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-Tile Count not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-DPU Count not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-Shave Count not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-DMA Count not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-NPU Freq(MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-Dpu_Clk(MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-NPU_Clk(MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-Minimum Frequency(MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-Maximum Frequency(MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-NPU Temperature(Celcius) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-NPU Power(Watts) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: MISC Npu Power not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Integrated NPU-Turbo Capability not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PowerSlider not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Current_ITSMode not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Active_Foreground not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: LatencyAPP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: InputLatency(ms) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: >100_ms_Lag not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: >200_ms_Lag not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: >1_s_Lag not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FPS_ML not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU(%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: iGPU_Usage(%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: dGPU_Usage(%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: NPU_Usage(%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Memory_Usage(%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Disk_Usage(%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Copy not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GDI Render not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Legacy Overlay not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Security not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 3D not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Video Decoding not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Video Encoding not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Video Processing not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Compute not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: HWP-OSPM Requested Energy Performance Preference not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Battery 1-Current State not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Battery 2-Current State not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: MISC Power Source not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: AC_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SYSTEM Battery Power Source not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Pkg CState Residency-C1(percent) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Pkg CState Residency-C4(percent) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Pkg CState Residency-C5(percent) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IDLE Z10 Residency (ZSC) (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IDLE Z9 Residency (ZSC) (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IDLE Z8 Residency (ZSC) (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IDLE Z7 (VDDOFF) Residency (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IDLE Z6 (CPUOFF) CCX0 Residency (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IDLE Z6 (CPUOFF) CCX1 Residency (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: IDLE GFX OFF Residency (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:AC_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Power Supply Mode not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:charge_level not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Battery Charge Level (%) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:remaining_capacity not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Remaining Capacity (mWh) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:cpu_prochot not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU PROCHOT Asserted not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:cpu_thermal_throttling not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Thermal Throttling not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:cpu_temp not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:cpu_tcc not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Thermal Limit (C) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Temperature (C) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: 1:cpu_clk not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPU Clock (MHz) not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FPS not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DiskUsage_Total not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CoreUsage_Total not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: % Committed Bytes In Use not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: gpu_0_usage not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: gpu_1_usage not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Dedicated Usage not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FPS not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SYSTEM Battery Designed Capacity not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SYSTEM Battery Full Capacity not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SYSTEM Battery Charge Rate not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SYSTEM Battery Charge Level not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SYSTEM MISC Power Mode not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EPP_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EPP_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EPP1_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EPP1_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SchedulingPolicy_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SchedulingPolicy_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ShortSchedulingPolicy_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ShortSchedulingPolicy_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FrequencyCap_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FrequencyCap_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FrequencyCap1_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FrequencyCap1_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfIncreaseThreshold_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfIncreaseThreshold_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfIncreaseThreshold1_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfIncreaseThreshold1_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfDecreaseThreshold_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfDecreaseThreshold_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfDecreaseThreshold1_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PerfDecreaseThreshold1_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PROCTHROTTLEMIN_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: PROCTHROTTLEMIN_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPMinCores_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: CPMinCores_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SOFTPARKLATENCY_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SOFTPARKLATENCY_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: HETEROPOLICY_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: HETEROPOLICY_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DISKIDLE_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: DISKIDLE_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: NVMEPRIMARYIDLETIMEOUT_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: NVMEPRIMARYIDLETIMEOUT_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: NVME_Power_Latency_Tolerance_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: NVME_Power_Latency_Tolerance_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: WLAN_PWR_SAVE_MODE_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: WLAN_PWR_SAVE_MODE_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ASPM_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ASPM_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPUPREFERENCEPOLICY_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: GPUPREFERENCEPOLICY_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Intel_GPU_Power_Plan_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Intel_GPU_Power_Plan_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: VPQB_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: VPQB_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SWVP_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: SWVP_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: USB_IOC_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: USB_IOC_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ESPOLICY_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ESPOLICY_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ESBATTTHRESHOLD_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: ESBATTTHRESHOLD_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: JS_Timer_Freq_AC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: JS_Timer_Freq_DC not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EPP not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: EPP_1 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_FREQUENCY_LIMIT not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_FREQUENCY_LIMIT_1 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_CPMIN not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_CPMAX not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_HETEROGENEOUS_POLICY not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_IncreaseThreshold not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_DecreaseThresHold not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_IncreaseTime not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_DecreaseTime not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: _PPM_SoftParkLatency not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: L0 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: L1 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: L2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: L3 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S0 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S1 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S2 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S3 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S4 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S5 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S6 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S7 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S8 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: S9 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Sa not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Sb not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Sc not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Sd not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Se not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: Sf not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FanSpeed_Thi64 not exist
+Thu, 15 May 2025 11:47:53: INFO     Chart item: FanSpeed not exist
+Thu, 15 May 2025 11:47:53: INFO     Finish complete chart data render
+Thu, 15 May 2025 11:47:53: INFO     Generate html file : C:\ProgramData\PXA\Logs\PXA054\0100_CinebenchR23\1747280791196_PXAReport.html
+Thu, 15 May 2025 11:47:53: INFO     ============================================================
+Thu, 15 May 2025 11:47:53: INFO             End of AutoLog [ErrorCode.SUCCESS] 
+Thu, 15 May 2025 11:47:53: INFO     ============================================================

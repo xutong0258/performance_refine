@@ -1,0 +1,53 @@
+- rule name: amd_check_rule_1
+  Root cause: Thermal prochot
+  Component: Thermal
+  Solution: ''
+  修复及验证: ''
+  判断标准: CPU频率掉到400MHz，且CPU core温度触发limit CPU0 CORES CORE0 Freq Eff ≤0.4GHz（不一定是0.4GHz，可能是≤0.54）
+    CPU0 INFRASTRUCTURE2 Value THM CORE ≥ CPU0 INFRASTRUCTURE2 Limit THM CORE CPU0
+    MISC PROCHOT ≠ 0
+  对比规则: 1. 频率下降到：Freq Eff ≤0.4GHz 2. 温度顶到限制：Value THM>=Limit THM 3. 且MISC PROCHOT
+    ≠ 0
+- rule name: amd_check_rule_2
+  Root cause: Charge AC prochot
+  Component: EC
+  Solution: ''
+  修复及验证: ''
+  判断标准: CPU频率掉到400MHz，且CPU core温度未触发limit CPU0 CORES CORE0 Freq Eff ≤0.4GHz（不一定是0.4GHz，可能是≤0.54）
+    CPU0 INFRASTRUCTURE2 Value THM CORE ＜CPU0 INFRASTRUCTURE2 Limit THM CORE CPU0
+    MISC PROCHOT ≠ 0
+  对比规则: 1. 频率下降到：Freq Eff ≤0.4GHz 2. 温度未达到限制：Value THM<Limit THM 3. 且MISC PROCHOT
+    ≠ 0
+- rule name: amd_check_rule_7
+  Root cause: Idle  Power 高
+  Component: EE
+  Solution: check idle场景
+  修复及验证: ''
+  判断标准: 对比Pass vs fail机台的场景测试前的Idle power有明显差异
+  对比规则: 对比pass和fail的Idle power阶段的 SOCKET Power的平均值 （以pass机器的平均值为标准，计算相对误差2%之内） Idel阶段：SOCKET
+    Power增长幅度突然增大 增长幅度 = (本期数据 - 上期数据)/ 上期数据 ×100% 增长幅度 > 200%
+- rule name: amd_check_rule_8
+  Root cause: TDC/EDC异常
+  Component: Power
+  Solution: ''
+  修复及验证: ''
+  判断标准: 对比pass/fail机台的TDC/EDC limit不一致，同时检查TDC/EDC value 行为不一致 CPU0 INFRASTRUCTURE
+    Limit TDC VDD CPU0 INFRASTRUCTURE Value TDC VDD CPU0 INFRASTRUCTURE Limit TDC
+    SOC CPU0 INFRASTRUCTURE Value TDC SOC CPU0 INFRASTRUCTURE Limit EDC VDD CPU0 INFRASTRUCTURE
+    Limit EDC SOC
+  对比规则: 对比pass和fail机器log TDC/EDC 是否触发limit 1. TDC VDD和TDC SOC limt平均值，恒定 2.  EDC VDD和
+    EDC SOC limt平均值，恒定 3. 如果limit平均值不一致，TDC/EDC异常 输出过程数据
+- rule name: amd_check_rule_14
+  Root cause: thermal module（STAPM）
+  Component: Thermal
+  Solution: 1、降低环境温度/增加Idle时间/出风口是否被阻挡；2、Thermal模组组装或散热膏涂抹异常
+  修复及验证: ''
+  判断标准: 支持STAPM方案的机台上：Pass vs fail机台的STT温度触发limit，相同sku机台如果有的顶到，表示这台机器的散热模组可能异常；同时还要确认测试时环温在25°左右
+    CPU0 INFRASTRUCTURE2 Limit STT APU = 0 CPU0 INFRASTRUCTURE2 Value STT APU = 0
+    CPU0 INFRASTRUCTURE2 Value THM CORE ＞ CPU0 INFRASTRUCTURE2 Limit THM CORE CPU0
+    INFRASTRUCTURE2 Value THM GFX＞CPU0 INFRASTRUCTURE2 Limit THM GFX,——做对比图形展示不做判断
+    CPU0 INFRASTRUCTURE2 Value THM SOC ＞ CPU0 INFRASTRUCTURE2 Limit THM SOC ,——做对比图形展示不做判断
+    CPU0 INFRASTRUCTURE Limit STT HS2 = 0——无需判断 CPU0 INFRASTRUCTURE Value STT HS2
+    = 0——无需判断
+  对比规则: fail机器log：平均值比对 1. 查看5个条件是否都满足 6.  判断散热模组热量是否为0：Value STT HS2 =0， Limit STT
+    HS2 = 0 如果满足以上条件，再看Enviroment sensor temp ≈ 25°。如果环境温度正常，则散热模组异常 判断结束后，需要对比pass.log，展示所有数据

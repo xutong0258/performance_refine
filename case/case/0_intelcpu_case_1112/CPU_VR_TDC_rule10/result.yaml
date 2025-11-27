@@ -1,0 +1,25 @@
+- rule name: check_rule_1
+  Root cause: CPU sample difference
+  Component: EE
+  Solution: Please EE confirm, if the gap is acceptable by Sample difference
+  修复及验证: 硬件不需要修复，更换硬件
+- rule name: check_rule_6
+  Root cause: Rest power higher
+  Component: Power
+  Solution: check any other function behvior calls CPU power during benchmark
+  修复及验证: change Tcc offset value to pass, verify
+- rule name: check_rule_7
+  Root cause: Idle power higher
+  Component: EE
+  Solution: PHM logs check idle power high reason
+  修复及验证: ''
+- rule name: check_rule_8
+  Root cause: GT power higher
+  Component: ''
+  Solution: ''
+  修复及验证: ''
+- rule name: check_rule_10
+  Root cause: VR TDC Clip-Power
+  Component: Power
+  Solution: Please power check  if VR TDC meet sepc
+  修复及验证: ''

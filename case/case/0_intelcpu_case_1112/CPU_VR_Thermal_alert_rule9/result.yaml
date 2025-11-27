@@ -1,0 +1,25 @@
+- rule name: check_rule_4
+  Root cause: Thermal prochot
+  Component: Thermal
+  Solution: Please power Thermal prochot reason further.
+  修复及验证: ''
+- rule name: check_rule_6
+  Root cause: Rest power higher
+  Component: Power
+  Solution: check any other function behvior calls CPU power during benchmark
+  修复及验证: change Tcc offset value to pass, verify
+- rule name: check_rule_7
+  Root cause: Idle power higher
+  Component: EE
+  Solution: PHM logs check idle power high reason
+  修复及验证: ''
+- rule name: check_rule_8
+  Root cause: GT power higher
+  Component: ''
+  Solution: ''
+  修复及验证: ''
+- rule name: check_rule_9
+  Root cause: VR thermal alert-thermal
+  Component: Thermal
+  Solution: Please check if VR temperature over spec during benchmark
+  修复及验证: ''

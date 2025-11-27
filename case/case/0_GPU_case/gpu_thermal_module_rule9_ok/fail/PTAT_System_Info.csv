@@ -1,0 +1,16 @@
+PTAT System Information
+Version ,02.01.1007
+"CPU Component"
+CPUID,0xB067
+Stepping,0x1
+Graphics ID,0x0
+Host ID,0xA72A
+Firmware Version,0x122
+CPU Name,RaptorLake HX Intel Processor
+CPU Brand String,13th Gen Intel(R) Core(TM) i7-13650HX
+TjMax,100
+TSC Freq,2.80GHz
+
+"PCH Component"
+PCHID,0x7A0C
+

@@ -1,0 +1,15 @@
+- rule name: check_rule_3
+  Root cause: CPU-Turbo Disabled
+  Component: BIOS
+  Solution: 更新BIOS开启Turbo重新测试
+  修复及验证: ''
+- rule name: check_rule_10
+  Root cause: CPU本体可能异常
+  Component: EE
+  Solution: ''
+  修复及验证: 使用相同sku机台复制验证
+- rule name: check_rule_11
+  Root cause: CPU Ttie.lmt被触发(触发Tdie,lmt)
+  Component: Thermal
+  Solution: ''
+  修复及验证: 使用相同sku机台复制验证

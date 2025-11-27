@@ -1,0 +1,280 @@
+2024/07/18 13:45:20 INFO    | 
+2024/07/18 13:45:20 INFO    | 
+2024/07/18 13:45:20 INFO    | ============================================================
+2024/07/18 13:45:20 INFO    |                    Start CGTT logParser 
+2024/07/18 13:45:20 INFO    | ============================================================
+2024/07/18 13:45:20 INFO    | Tool file version: 2.0.9.0, product version: 2.0.2.0
+2024/07/18 13:45:20 INFO    | Tool create date: Sun Apr  7 15:27:52 2024, modify date: Wed Nov  1 09:57:10 2023
+2024/07/18 13:45:20 INFO    | cmdline : ['C:\\Program Files (x86)\\AutoRI\\Config\\TestModules\\PXA\\Tools\\LogParser\\LogParser.exe', '-src', 'C:\\ProgramData\\PXA\\Logs\\PXA007\\CGTT000', '-prefix', '1721280296611']
+2024/07/18 13:45:20 INFO    | start to parse CGTT Test Result
+2024/07/18 13:45:20 INFO    | ============= Start CGTT logParser ============= 
+2024/07/18 13:45:20 INFO    | {'auto': False, 'debug': False, 'src': 'C:\\ProgramData\\PXA\\Logs\\PXA007\\CGTT000', 'setting': '', 'prefix': '1721280296611', 'cpu_pwr': False, 'cpu_pwr_gap': 0.0, 'gpu_pwr': False, 'gpu_pwr_gap': 0.0, 'cpu_freq': False, 'cpus_freq': False, 'cpu_freq_gap': 0.0, 'head_offset': 0, 'tail_offset': 10, 'sr': False, 're_parse': False, 'file': False, 'segment': None, 'trange': None, 'src_file': ''}
+2024/07/18 13:45:20 INFO    | load config file: C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_CGTTInfo.json
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_CGTTInfo.json
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_CGTTInfo_UnitInfo.json
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_iPTAT_18-07-2024_13H-25-07S139.csv
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_NvGPUMon.csv
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_PerformanceLog.csv
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_PXAReport.html
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611__ResultParser.log
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\CGTTLogParser.log
+2024/07/18 13:45:20 INFO    | The file prefix mismatch.
+2024/07/18 13:45:20 INFO    | Check file / folder --> C:\ProgramData\PXA\Logs\PXA007\CGTT000\PTAT_System_Info.csv
+2024/07/18 13:45:20 INFO    | The file prefix mismatch.
+2024/07/18 13:45:20 INFO    | Skip, 1721280296611_CGTTInfo.json
+2024/07/18 13:45:20 INFO    | Skip, 1721280296611_CGTTInfo_UnitInfo.json
+2024/07/18 13:45:20 INFO    | The iPTAT file was detected, 1721280296611_iPTAT_18-07-2024_13H-25-07S139.csv
+2024/07/18 13:45:20 INFO    | DataStore(len:1197) trim -> test_time: 2024-07-18T13:24:56.6113087+08:00 - 2024-07-18T13:24:56.6113087+08:00, offset: 0 - 10, DateAlign: False
+2024/07/18 13:45:20 INFO    | Raw DataStore: 2024-07-18 13:25:09.180000 ~ 2024-07-18 13:45:05.176000
+2024/07/18 13:45:20 INFO    | Trim data from tail, offset:10 - timestamp:2024-07-18 13:35:05.176000
+2024/07/18 13:45:20 INFO    | Trimmed DataStore(len:600)
+2024/07/18 13:45:20 INFO    | Trimmed DataStore(len:600), data range: 2024-07-18 13:35:06.173000 ~ 2024-07-18 13:45:05.176000
+2024/07/18 13:45:20 INFO    | Power-IA Core Power(Watts) not exist!
+2024/07/18 13:45:20 INFO    | Power-Integrated Graphics Power(Watts) not exist!
+2024/07/18 13:45:20 INFO    | ConfigTDP-Package TDP Power(Watts) not exist!
+2024/07/18 13:45:20 INFO    | Miscellaneous-Package Temperature(Degree C) not exist!
+2024/07/18 13:45:20 INFO    | CPU-Info-MMIO Package Temperature(Degree C) not exist!
+2024/07/18 13:45:20 INFO    | CPU-Info-TCC Offset Temperature(Degree C) not exist!
+2024/07/18 13:45:20 INFO    | Power-MSR EWMA Package Power(Watts) not exist!
+2024/07/18 13:45:20 INFO    | ConfigTDP-CTDP2-TDPFrequency(MHz) not exist!
+2024/07/18 13:45:20 INFO    | TCC not exist!
+2024/07/18 13:45:20 INFO    | Miscellaneous-DG Package Power(Watts) not exist!
+2024/07/18 13:45:20 INFO    | DG Package Power-DG0(Watts) not exist!
+2024/07/18 13:45:20 INFO    | Power Limit_1 Power-DG0(Watts) not exist!
+2024/07/18 13:45:20 INFO    | PL1_Min not exist!
+2024/07/18 13:45:20 INFO    | Turbo Parameters-GT VR TDC Current Limit(Ampere) not exist!
+2024/07/18 13:45:20 INFO    | The column: CPU20-Turbo Capability not exist
+2024/07/18 13:45:20 WARNING | The Condition is not matched: ('PL1 Power', None, 'SUB', 'cpu_pwr_gap', None, 'Not:cpu_pwr_by_percentage')
+2024/07/18 13:45:20 WARNING | Skip empty value for item CPU_PWR_MGAP_SPEC
+2024/07/18 13:45:20 WARNING | The Condition is not matched: ('PL1 Power', None, 'SUB', 'vice_cpu_pwr_gap', None, 'Not:vice_cpu_pwr_by_percentage')
+2024/07/18 13:45:20 WARNING | Skip empty value for item CPU_PWR_VGAP_SPEC
+2024/07/18 13:45:20 WARNING | The Condition is not matched: ('PL1_Min', None, 'SUB', 'cpu_pwr_gap', None, 'Not:cpu_pwr_by_percentage')
+2024/07/18 13:45:20 WARNING | Skip empty value for item CPU_PWR_MGAP_SPEC
+2024/07/18 13:45:20 WARNING | The "PL1_Min" value not exist, load the default: None
+2024/07/18 13:45:20 WARNING | Skip empty value for item CPU_PWR_MGAP_SPEC
+2024/07/18 13:45:20 WARNING | The Condition is not matched: ('PL1_Min', None, 'SUB', 'vice_cpu_pwr_gap', None, 'Not:vice_cpu_pwr_by_percentage')
+2024/07/18 13:45:20 WARNING | Skip empty value for item CPU_PWR_VGAP_SPEC
+2024/07/18 13:45:20 WARNING | The "PL1_Min" value not exist, load the default: None
+2024/07/18 13:45:20 WARNING | Skip empty value for item CPU_PWR_VGAP_SPEC
+2024/07/18 13:45:20 INFO    | The NVGPU file was detected, 1721280296611_NvGPUMon.csv
+2024/07/18 13:45:20 INFO    | DataStore(len:1082) trim -> test_time: 2024-07-18T13:24:56.6113087+08:00 - 2024-07-18T13:24:56.6113087+08:00, offset: 0 - 10, DateAlign: False
+2024/07/18 13:45:20 INFO    | Raw DataStore: 2024-07-18 13:24:59 ~ 2024-07-18 13:45:02
+2024/07/18 13:45:20 INFO    | Trim data from tail, offset:10 - timestamp:2024-07-18 13:35:02
+2024/07/18 13:45:20 INFO    | Trimmed DataStore(len:540)
+2024/07/18 13:45:20 INFO    | Trimmed DataStore(len:540), data range: 2024-07-18 13:35:02 ~ 2024-07-18 13:45:02
+2024/07/18 13:45:20 INFO    | process data trim
+2024/07/18 13:45:20 INFO    | data_trim: 1:slowdown - %
+2024/07/18 13:45:20 INFO    | MinTGP not exist!
+2024/07/18 13:45:20 INFO    | MaxTGP not exist!
+2024/07/18 13:45:20 WARNING | Traceback (most recent call last):
+  File "DataProcessor\op\converter.py", line 8, in convert_str_to_float
+ValueError: could not convert string to float: 
+
+2024/07/18 13:45:20 INFO    | TTemp not exist!
+2024/07/18 13:45:20 INFO    | slowdown not exist!
+2024/07/18 13:45:20 INFO    | MinGpuCLK not exist!
+2024/07/18 13:45:20 INFO    | condition ExpectedGpuPowerLimit mismatch
+2024/07/18 13:45:20 WARNING | The Condition is not matched: ('TGP', None, 'SUB', 'gpu_pwr_gap', None, 'Not:gpu_pwr_by_percentage')
+2024/07/18 13:45:20 WARNING | Skip empty value for item GPU_PWR_MGAP_SPEC
+2024/07/18 13:45:20 WARNING | The Condition is not matched: ('TGP', None, 'SUB', 'gpu_pwr_gap', None, 'Not:gpu_pwr_by_percentage')
+2024/07/18 13:45:20 WARNING | Skip empty value for item GPU_PWR_MGAP_SPEC
+2024/07/18 13:45:20 WARNING | The Condition is not matched: ('TGP', None, 'SUB', 'vice_gpu_pwr_gap', None, 'Not:vice_gpu_pwr_by_percentage')
+2024/07/18 13:45:20 WARNING | Skip empty value for item GPU_PWR_VGAP_SPEC
+2024/07/18 13:45:20 INFO    | The EC file was detected, 1721280296611_PerformanceLog.csv
+2024/07/18 13:45:20 INFO    | DataStore(len:772) trim -> test_time: 2024-07-18T13:24:56.6113087+08:00 - 2024-07-18T13:24:56.6113087+08:00, offset: 0 - 10, DateAlign: False
+2024/07/18 13:45:20 INFO    | Raw DataStore: 2024-07-18 13:24:57 ~ 2024-07-18 13:45:00
+2024/07/18 13:45:20 INFO    | Trim data from tail, offset:10 - timestamp:2024-07-18 13:35:00
+2024/07/18 13:45:20 INFO    | Trimmed DataStore(len:382)
+2024/07/18 13:45:20 INFO    | Trimmed DataStore(len:382), data range: 2024-07-18 13:35:00 ~ 2024-07-18 13:45:00
+2024/07/18 13:45:20 INFO    | AmbientSensorTempLimit not exist!
+2024/07/18 13:45:20 INFO    | AmbientSensor not exist!
+2024/07/18 13:45:20 INFO    | EnvironmentTemperature not exist!
+2024/07/18 13:45:20 INFO    | Skip, 1721280296611_PXAReport.html
+2024/07/18 13:45:20 INFO    | Skip, 1721280296611__ResultParser.log
+2024/07/18 13:45:21 INFO    | column STAPM Limit not exist
+2024/07/18 13:45:21 INFO    | column SLOW PPT Limit not exist
+2024/07/18 13:45:21 INFO    | column APU Power Customized not exist
+2024/07/18 13:45:21 INFO    | column APU Power Limit not exist
+2024/07/18 13:45:21 INFO    | column APU Power not exist
+2024/07/18 13:45:21 INFO    | column APU Power not exist
+2024/07/18 13:45:21 INFO    | load gap mode
+2024/07/18 13:45:21 INFO    | ****************** Check Job <<< CPU_PWR >>> ******************
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': '$DEFAULT_FALSE_CONSTANT'}
+2024/07/18 13:45:21 INFO    | Set default_value: False
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: None, execution_flag: 0
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'Package Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'PL1 Power Limit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'cpu_pwr_gap', 'LOp': None, 'Condition': 'Not:cpu_pwr_by_percentage', 'AliasConvert': True}
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'Package Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'PL1 Power Limit', 'SIndex': None, 'SMOp': 'MUL', 'SConst': 'cpu_pwr_gap', 'LOp': None, 'Condition': 'cpu_pwr_by_percentage', 'AliasConvert': True}
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'APU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'APU Power Limit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'cpu_pwr_gap', 'LOp': None, 'Condition': 'Not:cpu_pwr_by_percentage', 'AliasConvert': True}
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'APU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'APU Power Limit', 'SIndex': None, 'SMOp': 'MUL', 'SConst': 'cpu_pwr_gap', 'LOp': None, 'Condition': 'cpu_pwr_by_percentage', 'AliasConvert': True}
+2024/07/18 13:45:21 WARNING | The "APU Power" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The "APU Power Limit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The APU Power:None, APU Power Limit:None is None
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: True, execution_flag: 1
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT'}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: None, execution_flag: 0
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'Package Temperature', 'FIndex': 'MAX', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'TCC', 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': None, 'Condition': None, 'Tag': 'cpu_temp_status'}
+2024/07/18 13:45:21 INFO    | Append the result to InfoPool, cpu_temp_status: True
+2024/07/18 13:45:21 WARNING | The "None" value not exist, load the default: None
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'CORE Temperature', 'FIndex': 'MAX', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'CORE Temp Limit', 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': None, 'Condition': None, 'Tag': 'cpu_temp_status'}
+2024/07/18 13:45:21 WARNING | The "CORE Temperature" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The "CORE Temp Limit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The CORE Temperature:None, CORE Temp Limit:None is None
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': None, 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': 'AND', 'Condition': None}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: True, execution_flag: 1
+2024/07/18 13:45:21 INFO    | ****************** Job RTC -> 0b1 ******************
+2024/07/18 13:45:21 INFO    | ****************** Check Job <<< GPU_PWR >>> ******************
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': '$DEFAULT_FALSE_CONSTANT'}
+2024/07/18 13:45:21 INFO    | Set default_value: False
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: None, execution_flag: 0
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'NVGPU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'TGP', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'Not:gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'NVGPU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'TGP', 'SIndex': None, 'SMOp': 'MUL', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'NVGPU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'TGPv2', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'Not:gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'NVGPU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'TGPv2', 'SIndex': None, 'SMOp': 'MUL', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 WARNING | The "TGPv2" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The NVGPU Power:97.6, TGPv2:None is None
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'DG2 Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'DG2 Power Limit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'Not:gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'DG2 Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'DG2 Power Limit', 'SIndex': None, 'SMOp': 'MUL', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 WARNING | The "DG2 Power" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The "DG2 Power Limit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The DG2 Power:None, DG2 Power Limit:None is None
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'AMD DGPU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'AMD DGPU Power Limit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'Not:gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: True, setting: {'FOperand': 'AMD DGPU Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'AMD DGPU Power Limit', 'SIndex': None, 'SMOp': 'MUL', 'SConst': 'gpu_pwr_gap', 'LOp': None, 'Condition': 'gpu_pwr_by_percentage'}
+2024/07/18 13:45:21 WARNING | The "AMD DGPU Power" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The "AMD DGPU Power Limit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The AMD DGPU Power:None, AMD DGPU Power Limit:None is None
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: True, execution_flag: 1
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT'}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: None, execution_flag: 0
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'NVGPU Temp', 'FIndex': 'MAX', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'Target Temp', 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': None, 'Condition': None, 'Tag': 'gpu_temp_status'}
+2024/07/18 13:45:21 INFO    | Append the result to InfoPool, gpu_temp_status: False
+2024/07/18 13:45:21 WARNING | The "None" value not exist, load the default: None
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'AMD DGPU Temp', 'FIndex': 'MAX', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'AMD DGPU Temp Limit', 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': None, 'Condition': None, 'Tag': 'gpu_temp_status'}
+2024/07/18 13:45:21 WARNING | The "AMD DGPU Temp" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The "AMD DGPU Temp Limit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The AMD DGPU Temp:None, AMD DGPU Temp Limit:None is None
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'AMD DGPU VRAM Temp', 'FIndex': 'MAX', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'VRAM Temp Limit', 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': 'AND', 'Condition': 'VRAM Temp Limit', 'Tag': 'gpu_temp_status', 'DefaultResult': True}
+2024/07/18 13:45:21 WARNING | The "VRAM Temp Limit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': None, 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': 'AND', 'Condition': None}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: False, execution_flag: 1
+2024/07/18 13:45:21 INFO    | ****************** Job RTC -> 0b1001 ******************
+2024/07/18 13:45:21 INFO    | ****************** Check Job <<< TOTAL_PWR >>> ******************
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': '$DEFAULT_FALSE_CONSTANT'}
+2024/07/18 13:45:21 INFO    | Set default_value: False
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: None, execution_flag: 0
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'Total Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'Total Power Limit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'total_pwr_gap', 'LOp': None, 'Condition': 'Not:total_pwr_by_percentage', 'AliasConvert': True}
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'Total Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'Total Power Limit', 'SIndex': None, 'SMOp': 'MUL', 'SConst': 'total_pwr_gap', 'LOp': None, 'Condition': 'total_pwr_by_percentage', 'AliasConvert': True}
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: False, execution_flag: 1
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT'}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: None, execution_flag: 0
+2024/07/18 13:45:21 INFO    | ****************** Job RTC -> 0b10011 ******************
+2024/07/18 13:45:21 INFO    | Total Result: 1247489
+2024/07/18 13:45:21 INFO    | Query error status: 1247489, stage: 
+2024/07/18 13:45:21 INFO    | Mask: 255 / 7 / 0
+2024/07/18 13:45:21 INFO    | Query Status, job: CPU_PWR, error: ERR_1 / ERR_1
+2024/07/18 13:45:21 INFO    | Mask: 65280 / 1792 / 0
+2024/07/18 13:45:21 INFO    | Query Status, job: GPU_PWR, error: ERR_256 / ERR_2304
+2024/07/18 13:45:21 INFO    | Mask: 16711680 / 458752 / 0
+2024/07/18 13:45:21 INFO    | Query Status, job: TOTAL_PWR, error: ERR_196608 / ERR_1245184
+2024/07/18 13:45:21 INFO    | Mask: 0 / 0 / 197379
+2024/07/18 13:45:21 INFO    | Query Status, job: None, error: TERR_1247489 / TERR_196865
+2024/07/18 13:45:21 INFO    | Analysis status: ErrorCode.TOTAL_PWR_NOT_MEET_SPEC, data_process_error: False
+2024/07/18 13:45:21 INFO    | ****************** ExtendCheck ******************
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'PL1 Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'ExpectedCpuPowerLimit', 'SIndex': None, 'SMOp': 'ADD', 'SConst': 'ExpectedCpuPowerGap', 'LOp': 'AND', 'Condition': 'ExpectedCpuPowerLimit'}
+2024/07/18 13:45:21 WARNING | The "ExpectedCpuPowerLimit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'PL1 Power', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'ExpectedCpuPowerLimit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'ExpectedCpuPowerGap', 'LOp': 'AND', 'Condition': 'ExpectedCpuPowerLimit'}
+2024/07/18 13:45:21 WARNING | The "ExpectedCpuPowerLimit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': None, 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': 'AND', 'Condition': None}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: False, execution_flag: 0
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'STAPM Limit', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'ExpectedCpuPowerLimit', 'SIndex': None, 'SMOp': 'ADD', 'SConst': 'ExpectedCpuPowerGap', 'LOp': 'AND', 'Condition': 'ExpectedCpuPowerLimit'}
+2024/07/18 13:45:21 WARNING | The "ExpectedCpuPowerLimit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'STAPM Limit', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'ExpectedCpuPowerLimit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'ExpectedCpuPowerGap', 'LOp': 'AND', 'Condition': 'ExpectedCpuPowerLimit'}
+2024/07/18 13:45:21 WARNING | The "ExpectedCpuPowerLimit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': None, 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': 'AND', 'Condition': None}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: False, execution_flag: 0
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: None, setting: {'FOperand': 'TGPv2', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'LEQ', 'SOperand': 'ExpectedGpuPowerLimit', 'SIndex': None, 'SMOp': 'ADD', 'SConst': 'ExpectedGpuPowerGap', 'LOp': 'AND', 'Condition': 'ExpectedGpuPowerLimit'}
+2024/07/18 13:45:21 WARNING | The "ExpectedGpuPowerLimit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': 'TGPv2', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': 'ExpectedGpuPowerLimit', 'SIndex': None, 'SMOp': 'SUB', 'SConst': 'ExpectedGpuPowerGap', 'LOp': 'AND', 'Condition': 'ExpectedGpuPowerLimit'}
+2024/07/18 13:45:21 WARNING | The "ExpectedGpuPowerLimit" value not exist, load the default: None
+2024/07/18 13:45:21 WARNING | The Condition is not match
+2024/07/18 13:45:21 INFO    | >>>>>>>>>>>>> status: False, setting: {'FOperand': '$DEFAULT_TRUE_CONSTANT', 'FIndex': 'AVG', 'FMOp': None, 'FConst': None, 'Cop': 'GEQ', 'SOperand': None, 'SIndex': None, 'SMOp': None, 'SConst': None, 'LOp': 'AND', 'Condition': None}
+2024/07/18 13:45:21 INFO    | Set default_value: True
+2024/07/18 13:45:21 INFO    | <<<<<<<<<<<<< status: False, execution_flag: 0
+2024/07/18 13:45:21 INFO    | ****************** ExtendCheck: True ******************
+2024/07/18 13:45:21 INFO    | Skip Extend Check Item: GpuLBoundCheck / MinTGPFlag
+2024/07/18 13:45:21 INFO    | Skip Extend Check Item: GpuUBoundCheck / MaxTGPFlag
+2024/07/18 13:45:21 INFO    | Skip Extend Check Item: CpuMinCLKCheck / MinCpuCLKFlag
+2024/07/18 13:45:21 INFO    | Skip Extend Check Item: GpuMinCLKCheck / MinGpuCLKFlag
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: Power-IA Core Power
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: TDP
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: EWMA Package Power
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: STAPM Limit
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: APU Power
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: FAST PPT Limit
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: SLOW PPT Limit
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: Sustained Limit
+2024/07/18 13:45:21 WARNING | Append Charts: CPU Power Package
+2024/07/18 13:45:21 WARNING | Append Charts: Turbo Parameters Clip Reason
+2024/07/18 13:45:21 WARNING | Append Charts: CPU Turbo Capability
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: CORE Temperature
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: CORE Temp Limit
+2024/07/18 13:45:21 WARNING | Append Charts: CPU Temp
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: CPU Min Frequency
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: Base Frequency
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: CTDP2-TDPFrequency
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: MinCpuCLK
+2024/07/18 13:45:21 WARNING | Append Charts: CPU Frequency
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: Power-Integrated Graphics Power
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: Power-IA Core Power
+2024/07/18 13:45:21 WARNING | Skip Charts: IGFX Power
+2024/07/18 13:45:21 WARNING | Append Charts: Icc Max
+2024/07/18 13:45:21 WARNING | Append Charts: VR TDC
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: AMD DGPU Power
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: AMD DGPU Power Limit
+2024/07/18 13:45:21 WARNING | Skip Charts: AMD DGPU Power
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: AMD DGPU Temp
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: AMD DGPU Temp Limit
+2024/07/18 13:45:21 WARNING | Skip Charts: AMD DGPU Temp
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: MinTGP
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: MaxTGP
+2024/07/18 13:45:21 WARNING | Append Charts: NVGPU Power
+2024/07/18 13:45:21 WARNING | Append Charts: NVGPU Temp
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: MinGpuCLK
+2024/07/18 13:45:21 WARNING | Append Charts: NVGPU CLK
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: STP Sensor
+2024/07/18 13:45:21 WARNING | Skip Charts: STP Sensor
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: AmbientSensorTempLimit
+2024/07/18 13:45:21 WARNING | Append Charts: AmbientSensor Temp
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: Main Board Temp(40E)
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: CPU Local Temp(4B0)
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: GPU Remote Temp(4B3)
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: Average GPU Temp(C0A)
+2024/07/18 13:45:21 WARNING | [Data Not Exist]: CPUProchotOnTemp
+2024/07/18 13:45:21 WARNING | Skip Charts: Temp by EC
+2024/07/18 13:45:21 WARNING | Append Charts: FanSpeed
+2024/07/18 13:45:21 INFO    | Generate test report: C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_CGTTReport.html, please wait...
+2024/07/18 13:45:22 INFO    | Output file to -> C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_CGTTReport.html
+2024/07/18 13:45:23 INFO    | Export Json file: C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_result.json
+2024/07/18 13:45:23 INFO    | Export Json file: C:\ProgramData\PXA\Logs\PXA007\CGTT000\1721280296611_info_pool.json
+2024/07/18 13:45:23 INFO    | ============================================================
+2024/07/18 13:45:23 INFO    | End of CGTT logParser [ErrorCode.TOTAL_PWR_NOT_MEET_SPEC: 18]
+2024/07/18 13:45:23 INFO    | ============================================================

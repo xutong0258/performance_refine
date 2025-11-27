@@ -1,0 +1,48 @@
+{
+  "diagnosis_time": "2025-11-27 13:27:26",
+  "case_type": [
+    "Intel_Case",
+    "GPU_Case"
+  ],
+  "config_file": "graph_config\\intel_graph.json",
+  "total_rules_checked": 10,
+  "triggered_rules": 3,
+  "results": [
+    {
+      "rule_id": "rule_6",
+      "rule_name": "Rest power较高",
+      "judgment_standard": "Power-Package Power(Watts)指标和Pass文件比较差别较大",
+      "comparison_rule": "Power-Package Power(Watts)取平均值与pass的文件取同列取平均值对比（3%），无明显差别的话Power-Rest of Package Power(Watts)指标取平均值和Pass文件的同列取平均值比对（3%）",
+      "root_cause_id": "rc_rest_power_high",
+      "root_cause": "Rest power higher",
+      "component": "Power",
+      "solution_id": "sol_check_rest_power",
+      "solution": "check any other function behvior calls CPU power during benchmark",
+      "verification": ""
+    },
+    {
+      "rule_id": "rule_12",
+      "rule_name": "TCC offset异常检测",
+      "judgment_standard": "Turbo Parameters-IA Clip Reason=Thermal Event",
+      "comparison_rule": "偏差在3%以上的，当Turbo Parameters-IA Clip Reason=Thermal Event时，Miscellaneous-TCc Offset Temperature(Degree C) pass和fail对比",
+      "root_cause_id": "rc_tcc_offset_abnormal",
+      "root_cause": "TCC offset abnormal",
+      "component": "Thermal",
+      "solution_id": "sol_change_tcc_offset",
+      "solution": "",
+      "verification": "change Tcc offset value to pass, verify"
+    },
+    {
+      "rule_id": "rule_18",
+      "rule_name": "TVB检测",
+      "judgment_standard": "IA clip reason包含TVB",
+      "comparison_rule": "Turbo Parameters-IA Clip Reason列中有TVB",
+      "root_cause_id": "rc_vr_tdc_tvb",
+      "root_cause": "VR_TDC",
+      "component": "power",
+      "solution_id": "sol_retest_0c",
+      "solution": "please reteset with temperature 0C envrioment",
+      "verification": "0度环境下复测"
+    }
+  ]
+}

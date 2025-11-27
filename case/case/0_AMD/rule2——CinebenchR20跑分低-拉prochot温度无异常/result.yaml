@@ -1,0 +1,10 @@
+- rule name: check_rule_2
+  Root cause: Charge AC prochot
+  Component: EC
+  Solution: ''
+  修复及验证: ''
+- rule name: check_rule_7
+  Root cause: Idle  Power 高
+  Component: EE
+  Solution: check idle场景
+  修复及验证: ''

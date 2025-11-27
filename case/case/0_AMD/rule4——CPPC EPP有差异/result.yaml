@@ -1,0 +1,20 @@
+- rule name: check_rule_3
+  Root cause: CPU-Turbo Disabled
+  Component: BIOS
+  Solution: 更新BIOS开启Turbo重新测试
+  修复及验证: ''
+- rule name: check_rule_4
+  Root cause: EPP value abnormal（power mode不一致）
+  Component: SDE
+  Solution: 将EPP更改成一样值后重新测试
+  修复及验证: ''
+- rule name: check_rule_5
+  Root cause: PowerSetting(SPL/SPPT/FPPT Limit) abnormal
+  Component: SDE
+  Solution: 将Power Setting更新成一样值后重新测试
+  修复及验证: ''
+- rule name: check_rule_6
+  Root cause: TimeConstant abnormal
+  Component: SDE
+  Solution: 将TimeConstant值更新成一样后重新测试
+  修复及验证: ''

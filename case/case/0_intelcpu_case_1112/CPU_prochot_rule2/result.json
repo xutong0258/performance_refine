@@ -1,0 +1,47 @@
+{
+  "diagnosis_time": "2025-11-27 11:37:48",
+  "case_type": [
+    "Intel_Case"
+  ],
+  "config_file": "D:\\PycharmProjects\\02_Pefromance\\graph_config\\intel_graph.json",
+  "total_rules_checked": 10,
+  "triggered_rules": 3,
+  "results": [
+    {
+      "rule_id": "rule_6",
+      "rule_name": "Rest power较高",
+      "judgment_standard": "Power-Package Power(Watts)指标和Pass文件比较差别较大",
+      "comparison_rule": "Power-Package Power(Watts)取平均值与pass的文件取同列取平均值对比（3%），无明显差别的话Power-Rest of Package Power(Watts)指标取平均值和Pass文件的同列取平均值比对（3%）",
+      "root_cause_id": "rc_rest_power_high",
+      "root_cause": "Rest power higher",
+      "component": "Power",
+      "solution_id": "sol_check_rest_power",
+      "solution": "check any other function behvior calls CPU power during benchmark",
+      "verification": ""
+    },
+    {
+      "rule_id": "rule_7",
+      "rule_name": "Idle power较高",
+      "judgment_standard": "idle power有明显差别，ewma曲线表现差别大",
+      "comparison_rule": "Power-Package Power(Watts)idle阶段数据取平均值与pass的文件取同列idle阶段取平均值对比（3%）",
+      "root_cause_id": "rc_idle_power_high",
+      "root_cause": "Idle power higher",
+      "component": "EE",
+      "solution_id": "sol_check_idle_power",
+      "solution": "PHM logs check idle power high reason",
+      "verification": ""
+    },
+    {
+      "rule_id": "rule_11",
+      "rule_name": "Tau异常检测",
+      "judgment_standard": "结合package power/PL1/P2/，发现clip reason是PL1但是package power明显跟PL1有滞后的情况下，对比Tau",
+      "comparison_rule": "当clip reason是PL1但是package power与PL1偏差大",
+      "root_cause_id": "rc_tau_abnormal",
+      "root_cause": "Tau abnormal",
+      "component": "Thermal",
+      "solution_id": "sol_check_tau",
+      "solution": "",
+      "verification": ""
+    }
+  ]
+}

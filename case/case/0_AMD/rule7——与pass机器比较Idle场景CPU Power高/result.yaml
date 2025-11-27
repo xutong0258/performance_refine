@@ -1,0 +1,10 @@
+- rule name: check_rule_3
+  Root cause: CPU-Turbo Disabled
+  Component: BIOS
+  Solution: 更新BIOS开启Turbo重新测试
+  修复及验证: ''
+- rule name: check_rule_7
+  Root cause: Idle  Power 高
+  Component: EE
+  Solution: check idle场景
+  修复及验证: ''

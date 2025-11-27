@@ -1,0 +1,15 @@
+- rule name: gpu_rule_1
+  Root cause: GPU sample difference
+  Component: EE
+  Solution: Please EE check ,if the gap is acceptable by Sample difference
+  修复及验证: change to pass EPP value to verify, furhter check PPM version
+- rule name: gpu_rule_4
+  Root cause: GPU OC related
+  Component: BIOS
+  Solution: Retest with the same OC settings
+  修复及验证: ''
+- rule name: gpu_rule_7
+  Root cause: 1:FBVDD Power (W) abnormal
+  Component: EE
+  Solution: ''
+  修复及验证: ''

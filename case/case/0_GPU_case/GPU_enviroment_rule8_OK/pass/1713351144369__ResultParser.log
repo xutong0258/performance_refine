@@ -1,0 +1,289 @@
+Wed, 17 Apr 2024 19:12:40: INFO     ==========>ResultParser<=============
+Wed, 17 Apr 2024 19:12:40: INFO     command line: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\ResultParser.exe report -single_report -source C:\ProgramData\PXA\Logs\PXA002\CGTT_Customer000 -prefix 1713351144369
+Wed, 17 Apr 2024 19:12:40: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Config.yaml
+Wed, 17 Apr 2024 19:12:40: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job.yaml
+Wed, 17 Apr 2024 19:12:40: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job_thermal.yaml
+Wed, 17 Apr 2024 19:12:40: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job_BXA.yaml
+Wed, 17 Apr 2024 19:12:40: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\Job_Perf.yaml
+Wed, 17 Apr 2024 19:12:40: INFO     =========== Create Summary/Analysis Report =========== 
+Wed, 17 Apr 2024 19:12:41: ERROR    'NoneType' object is not iterable
+Wed, 17 Apr 2024 19:12:41: ERROR    Traceback (most recent call last):
+  File "common\CommonLib.py", line 223, in warp
+  File "report\report_summary.py", line 475, in _fetch_time_line
+TypeError: 'NoneType' object is not iterable
+
+Wed, 17 Apr 2024 19:12:41: WARNING  ===> suppress exception, return None <===
+Wed, 17 Apr 2024 19:12:41: INFO     Skip file, .json - 1713351144369_cgttinfo.json
+Wed, 17 Apr 2024 19:12:41: INFO     Skip file, .json - 1713351144369_cgttinfo.json
+Wed, 17 Apr 2024 19:12:41: INFO     Skip file, .json - 1713351144369_cgttinfo_unitinfo.json
+Wed, 17 Apr 2024 19:12:41: INFO     Skip file, .json - 1713351144369_cgttinfo_unitinfo.json
+Wed, 17 Apr 2024 19:12:41: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\ToolMap.yaml
+Wed, 17 Apr 2024 19:12:41: INFO     Try to parse csv file, tat -- 1713351144369_iptat_17-04-2024_18h-52-34s708.csv
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Power-Package Power(Watts) --> Package Power, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Power-Package Power(Watts) --> cpu_pwr, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_1 Power(Watts) --> PL1 Power, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_2 Power(Watts) --> PL2 Power, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Gfx Component-Current Slice-Gfx Frequency(MHz) --> iGpu Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Gfx Component-P0 Frequency(MHz) --> iGpu P0 Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Gfx Component-PN Frequency(MHz) --> iGpu PN Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU{{CoreNum}}-Frequency(MHz) --> Core{{CoreNum}} Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU-Info-LFM(MHz) --> LFM, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU-Info-HFM(MHz) --> HFM, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Pkg CState Residency-C8(percent) --> PC8, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Pkg CState Residency-C10(percent) --> PC10, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Miscellaneous-MMIO Package Temperature(Degree C) --> Package Temp, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Power-MSR EWMA Package Power(Watts) not exist!
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Gfx Component-DTS(Degree C) --> iGPU DTS, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Power-Integrated Graphics Power(Watts) not exist!
+Wed, 17 Apr 2024 19:12:41: INFO     ConfigTDP-NominalTDPFrequency(MHz) not exist!
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU-Info-{{PCoreNum}}- Core Active(MHz) --> Core{{PCoreNum}} Active Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU-Info-{{CoreNum}}- pCore Active(MHz) --> Cpu{{CoreNum}} pCore Active Freq, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU-Info-{{CoreNum}}- eCore Active(MHz) --> Cpu{{CoreNum}} eCore Active Freq, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Battery 1-Current rate of drain(mW/h) not exist!
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: Battery0-Current Rate(mW/h) --> Battery Current rate, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Core1 Active Frequency not exist!
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU-Info-1- pCore Active(MHz) --> Core1 Active Freq, match flag: 0
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU0-Core Type --> pCore 0 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU1-Core Type --> pCore 1 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU2-Core Type --> pCore 2 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU3-Core Type --> pCore 3 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU4-Core Type --> pCore 4 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU5-Core Type --> pCore 5 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU6-Core Type --> pCore 6 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU7-Core Type --> pCore 7 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU8-Core Type --> pCore 8 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU9-Core Type --> pCore 9 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU10-Core Type --> pCore 10 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU11-Core Type --> pCore 11 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU12-Core Type --> eCore 12 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU13-Core Type --> eCore 13 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU14-Core Type --> eCore 14 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU15-Core Type --> eCore 15 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU16-Core Type --> eCore 16 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU17-Core Type --> eCore 17 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU18-Core Type --> eCore 18 Freq
+Wed, 17 Apr 2024 19:12:41: INFO     Column mapped: CPU19-Core Type --> eCore 19 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Try to parse csv file, tat -- 1713351144369_iptat_17-04-2024_18h-52-34s708.csv
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Power-Package Power(Watts) --> Package Power, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Power-Package Power(Watts) --> cpu_pwr, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_1 Power(Watts) --> PL1 Power, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Turbo Parameters-MMIO Power Limit_2 Power(Watts) --> PL2 Power, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Gfx Component-Current Slice-Gfx Frequency(MHz) --> iGpu Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Gfx Component-P0 Frequency(MHz) --> iGpu P0 Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Gfx Component-PN Frequency(MHz) --> iGpu PN Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU{{CoreNum}}-Frequency(MHz) --> Core{{CoreNum}} Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU-Info-LFM(MHz) --> LFM, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU-Info-HFM(MHz) --> HFM, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Pkg CState Residency-C8(percent) --> PC8, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Pkg CState Residency-C10(percent) --> PC10, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Miscellaneous-MMIO Package Temperature(Degree C) --> Package Temp, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Power-MSR EWMA Package Power(Watts) not exist!
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Gfx Component-DTS(Degree C) --> iGPU DTS, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Power-Integrated Graphics Power(Watts) not exist!
+Wed, 17 Apr 2024 19:12:42: INFO     ConfigTDP-NominalTDPFrequency(MHz) not exist!
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU-Info-{{PCoreNum}}- Core Active(MHz) --> Core{{PCoreNum}} Active Frequency, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU-Info-{{CoreNum}}- pCore Active(MHz) --> Cpu{{CoreNum}} pCore Active Freq, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU-Info-{{CoreNum}}- eCore Active(MHz) --> Cpu{{CoreNum}} eCore Active Freq, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Battery 1-Current rate of drain(mW/h) not exist!
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: Battery0-Current Rate(mW/h) --> Battery Current rate, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Core1 Active Frequency not exist!
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU-Info-1- pCore Active(MHz) --> Core1 Active Freq, match flag: 0
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU0-Core Type --> pCore 0 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU1-Core Type --> pCore 1 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU2-Core Type --> pCore 2 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU3-Core Type --> pCore 3 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU4-Core Type --> pCore 4 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU5-Core Type --> pCore 5 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU6-Core Type --> pCore 6 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU7-Core Type --> pCore 7 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU8-Core Type --> pCore 8 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU9-Core Type --> pCore 9 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU10-Core Type --> pCore 10 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU11-Core Type --> pCore 11 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU12-Core Type --> eCore 12 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU13-Core Type --> eCore 13 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU14-Core Type --> eCore 14 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU15-Core Type --> eCore 15 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU16-Core Type --> eCore 16 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU17-Core Type --> eCore 17 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU18-Core Type --> eCore 18 Freq
+Wed, 17 Apr 2024 19:12:42: INFO     Column mapped: CPU19-Core Type --> eCore 19 Freq
+Wed, 17 Apr 2024 19:12:43: INFO     Try to parse csv file, nv -- 1713351144369_nvgpumon.csv
+Wed, 17 Apr 2024 19:12:43: INFO     Head line verify passed
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:slowdown --> Slowdown, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:pwr_tgp --> TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:pwr_tgp --> gpu_pwr, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:d_notifier_limit --> D Notifier, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Base Clock --> Base Clock, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Boost Clock --> Boost Clock, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Memory Clock --> Memory Clock, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: AC Max Rated TGP --> AC Max Rated TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: AC VBIOS Rated TGP --> AC VBIOS Rated TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: DC Max GPU Limit --> DC Max GPU Limit, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: DC VBIOS Rated TGP --> DC VBIOS Rated TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Target Temp --> Target Temp, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:gpu_state --> Gpu State, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:ppab_state --> PPAB State, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:p_state --> PState, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:capping_reason --> Capping Reason, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Try to parse csv file, nv -- 1713351144369_nvgpumon.csv
+Wed, 17 Apr 2024 19:12:43: INFO     Head line verify passed
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:slowdown --> Slowdown, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:pwr_tgp --> TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:pwr_tgp --> gpu_pwr, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:d_notifier_limit --> D Notifier, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Base Clock --> Base Clock, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Boost Clock --> Boost Clock, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Memory Clock --> Memory Clock, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: AC Max Rated TGP --> AC Max Rated TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: AC VBIOS Rated TGP --> AC VBIOS Rated TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: DC Max GPU Limit --> DC Max GPU Limit, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: DC VBIOS Rated TGP --> DC VBIOS Rated TGP, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: Target Temp --> Target Temp, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:gpu_state --> Gpu State, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:ppab_state --> PPAB State, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:p_state --> PState, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Column mapped: 1:capping_reason --> Capping Reason, match flag: 0
+Wed, 17 Apr 2024 19:12:43: INFO     Try to parse csv file, ectool -- 1713351144369_performancelog.csv
+Wed, 17 Apr 2024 19:12:43: ERROR    Unknown log type, please verify the tool arguments or config.yaml
+Wed, 17 Apr 2024 19:12:43: INFO     Try to parse csv file, ectool -- 1713351144369_performancelog.csv
+Wed, 17 Apr 2024 19:12:43: ERROR    Unknown log type, please verify the tool arguments or config.yaml
+Wed, 17 Apr 2024 19:12:43: INFO     Loading cof file: C:\Program Files (x86)\AutoRI\Config\TestModules\PXA\Tools\LogParser\Config\AutoMark.yaml
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PROCHOT not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Power-IA Core Power(Watts) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EWMA not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Turbo Parameters-MMIO Power Limit_4 Power(Watts) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: STAPM not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: STAPM Limit not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: SLOW PPT Limit not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: SLOW PPT not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: FAST PPT Limit not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: FAST PPT not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: MISC STAPM Time Constant not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: MISC Slow PPT Time Constant not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: SOCKET Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Power Correlation VDDCR_SOC Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: SOC SOC Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Base Frequency not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Max Frequency not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Core{{PCoreNum}} Active Frequency not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: ConfigTDP-NominalTDPFrequency(MHz) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: STT APU Limit (C) [0] (C) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: STT APU Value (C) [0] (C) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: STT Limit not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: STT Value not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE2 Value THM CORE not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Value THM not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE2 Limit THM CORE not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Limit THM not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE2 Value THM SOC not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE2 Limit THM SOC not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Limit TDC VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Value TDC VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: TDC TDC Limit VDDCR_VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: TDC TDC Value VDDCR_VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: TDC VDD Limit (A) [0] (A) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: TDC SOC Limit (A) [0] (A) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Limit TDC not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Value TDC not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Limit EDC VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE Value EDC VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EDC EDC Limit VDDCR_VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EDC IddMax Max VDDCR_VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EDC IddMax Avg VDDCR_VDD not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EDC VDD Limit (A) [0] (A) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EDC SOC Limit (A) [0] (A) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EDC EDC Limit not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EDC EDC Value not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Power-IA Core Power(Watts) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: EWMA not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Turbo Parameters-MMIO Power Limit_4 Power(Watts) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Power-Integrated Graphics Power(Watts) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GFX GFX Freq not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GFX GFX Freq Eff not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Freq Eff GFX (GHz) [0] (GHz) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE2 Limit THM GFX not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: INFRASTRUCTURE2 Value THM GFX not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: 1:DC_GPU_TDP_Limit(mW) not exist
+Wed, 17 Apr 2024 19:12:43: WARNING  Could not convert  to numeric
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: 1:mem_temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Turbo On not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Turbo Off not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Throt On not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Throt Off not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU local Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Sensor not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU_Avg not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Turbo On not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Turbo Off not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Throt On not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Throt Off not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU local Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Sensor not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU_Avg not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Environment Sensor not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: STP Sensor not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Thm Turbo On not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Thm Turbo Off not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Thm Throt On not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Thm Throt Off not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PCH local Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PCH sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PCH not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: SSD sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: charge sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: RAM Sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: VRAM Sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: FBVDDQ Sensor Temp not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: VRAMSensor not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: FBVDDQSensor not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Psys not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Fan1Speed not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Fan2Speed not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Fan1 not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Fan2 not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: ThermalMode not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Adapter not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Core Utility (avg) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Total CPU Utility not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Core Usage (avg) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Total CPU Usage not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Max CPU/Thread Usage not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Package Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: IA Cores Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GT Cores Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PL1 Power Limit (Static) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PL1 Power Limit (Dynamic) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PL2 Power Limit (Static) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: PL2 Power Limit (Dynamic) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Rail Powers (avg) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU Core (NVVDD) Input Power (sum) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GPU 16-pin HVPWR Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: CPU Package Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: IA Cores Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: GT Cores Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: System Agent Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Rest-of-Chip Power not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Core Effective Clocks (avg) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Average Effective Clock not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Core Distance to TjMAX (avg) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Core Temperatures (avg) not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: HWP-OSPM Requested Energy Performance Preference not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Battery 1-Current State not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: Battery 2-Current State not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: MISC Power Source not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: 1:cpu_thermal_throttling not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: FPS not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: DiskUsage_Total not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: % Committed Bytes In Use not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Chart item: FPS not exist
+Wed, 17 Apr 2024 19:12:43: INFO     Finish complete chart data render
+Wed, 17 Apr 2024 19:12:43: INFO     Generate html file : C:\ProgramData\PXA\Logs\PXA002\CGTT_Customer000\1713351144369_PXAReport.html
+Wed, 17 Apr 2024 19:12:44: INFO     ============================================================
+Wed, 17 Apr 2024 19:12:44: INFO             End of AutoLog [ErrorCode.SUCCESS] 
+Wed, 17 Apr 2024 19:12:44: INFO     ============================================================

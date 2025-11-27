@@ -1,0 +1,5 @@
+- rule name: check_rule_1
+  Root cause: CPU sample difference
+  Component: EE
+  Solution: Please EE confirm, if the gap is acceptable by Sample difference
+  修复及验证: 硬件不需要修复，更换硬件

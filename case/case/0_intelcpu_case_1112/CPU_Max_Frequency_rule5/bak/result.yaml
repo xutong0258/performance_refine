@@ -1,0 +1,15 @@
+- rule name: check_rule_1
+  Root cause: CPU sample difference
+  Component: EE
+  Solution: Please EE confirm, if the gap is acceptable by Sample difference
+  修复及验证: 硬件不需要修复，更换硬件
+- rule name: check_rule_8
+  Root cause: GT power higher
+  Component: ''
+  Solution: ''
+  修复及验证: ''
+- rule name: check_rule_16
+  Root cause: Enviroment issue
+  Component: Thermal
+  Solution: Please retest with the same Enviorment
+  修复及验证: ''
